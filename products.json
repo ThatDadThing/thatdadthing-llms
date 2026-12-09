@@ -9,7 +9,7 @@
       "description": "Dad knows the plot before the cocoa is poured. The 632 Christmas Movies T-Shirt is a funny Christmas gift for the man who calls every ending and watches anyway.",
       "category": "T-Shirt",
       "datePublished": "2026-10-22T12:48:20-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "632 Christmas movies",
@@ -81,11 +81,6 @@
           "id": "352721109184",
           "name": "😄 Groan & Bear It",
           "url": "https://www.thatdadthing.com/collections/dad-jokes"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -111,7 +106,7 @@
       "description": "Life moves faster near the end of the roll. This funny toilet paper T-shirt gives Dad's aging wisdom a vintage look and a punchline worth passing around.",
       "category": "T-Shirt",
       "datePublished": "2026-10-26T07:26:27-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "aging humor",
@@ -179,11 +174,6 @@
           "id": "315543060672",
           "name": "📚 The Full Dad-a-Log™",
           "url": "https://www.thatdadthing.com/collections/all"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -202,13 +192,105 @@
       }
     },
     {
+      "id": "10423752261824",
+      "name": "Almost There T-Shirt",
+      "url": "https://www.thatdadthing.com/products/almost-there-t-shirt",
+      "description": "Dad's ready. Everyone else is almost there. Shop this funny sarcastic dad T-shirt for fathers who know the struggle of waiting on the whole family.",
+      "category": "T-Shirt",
+      "datePublished": "2026-12-07T07:00:02-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "almost there",
+        "dad humor",
+        "dad sayings",
+        "dry snark",
+        "evergreen",
+        "family humor",
+        "funny dad shirts",
+        "gifts for dad",
+        "impatient dad",
+        "relatable dad humor",
+        "sarcastic dad",
+        "vintage typography"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Navy",
+            "Blue Spruce",
+            "Moss",
+            "Pepper",
+            "Espresso"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/navy-almost-there-t-shirt.webp?v=1796557629",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/pepper-almost-there-t-shirt.webp?v=1796557629",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/blue-spruce-almost-there-t-shirt.webp?v=1796557629",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/moss-almost-there-t-shirt.webp?v=1796557629",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/espresso-almost-there-t-shirt.webp?v=1796557629",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "352784974016",
+          "name": "⚡ Fully Charged, Rarely Useful",
+          "url": "https://www.thatdadthing.com/collections/%E2%9A%A1-fully-charged-rarely-useful"
+        },
+        {
+          "id": "352785006784",
+          "name": "📖 The Gospel According to Dad",
+          "url": "https://www.thatdadthing.com/collections/%F0%9F%93%96-the-gospel-according-to-dad"
+        },
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "482236039360",
+          "name": "New | 🚗 Just Rolled In",
+          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
+        }
+      ]
+    },
+    {
       "id": "8593920262336",
       "name": "Bad Decisions T-Shirt",
       "url": "https://www.thatdadthing.com/products/bad-decisions-t-shirt-1",
       "description": "Dad built the picnic table himself. Getting it out of the garage is the next job. Bad Decisions shirt for the man whose quick projects become family stories.",
       "category": "T-Shirt",
       "datePublished": "2026-06-03T11:52:10-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "bad decisions shirt",
@@ -296,7 +378,7 @@
       "description": "Because Dad Said So T-Shirt: for the dad whose four-word ruling ends every family debate. A funny gift for Dad, because the appeal has already been denied.",
       "category": "T-Shirt",
       "datePublished": "2026-10-14T07:00:06-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "because i said so",
@@ -368,11 +450,6 @@
           "id": "352784941248",
           "name": "🧠 Because I Said So",
           "url": "https://www.thatdadthing.com/collections/because-i-said-so"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -393,13 +470,178 @@
       }
     },
     {
+      "id": "10351932080320",
+      "name": "Before Asking Dad T-Shirt",
+      "url": "https://www.thatdadthing.com/products/before-asking-dad-t-shirt",
+      "description": "Before asking Dad, check the coffee, mood, and Honey-Do List. This funny dad T-shirt comes with one warning: Proceed with caution. Results may vary.",
+      "category": "T-Shirt",
+      "datePublished": "2026-11-18T07:00:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "before asking dad shirt",
+        "dad humor t-shirt",
+        "funny dad t-shirt",
+        "funny father shirt",
+        "proceed with caution dad shirt"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Black",
+            "Navy",
+            "Blue Spruce",
+            "Pepper",
+            "Espresso"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Black_-_Before_Asking_Dad_T-Shirt.webp?v=1794933626",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Pepper_-_Before_Asking_Dad_T-Shirt.webp?v=1794933638",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Navy_-_Before_Asking_Dad_T-Shirt.webp?v=1794933631",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Espresso_-_Before_Asking_Dad_T-Shirt.webp?v=1794933641",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Blue_Spruce_-_Before_Asking_Dad_T-Shirt.webp?v=1794933634",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "352784941248",
+          "name": "🧠 Because I Said So",
+          "url": "https://www.thatdadthing.com/collections/because-i-said-so"
+        },
+        {
+          "id": "482236039360",
+          "name": "New | 🚗 Just Rolled In",
+          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
+        }
+      ]
+    },
+    {
+      "id": "10408242643136",
+      "name": "But Did You Die T-Shirt",
+      "url": "https://www.thatdadthing.com/products/but-did-you-die-t-shirt",
+      "description": "The But Did You Die T-Shirt features a wrecked bicycle and classic dad sarcasm. A funny gift for cycling dads who consider survival a successful adventure.",
+      "category": "T-Shirt",
+      "datePublished": "2026-12-02T09:25:00-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "but did you die",
+        "cycling dad",
+        "dad logic",
+        "dad sarcasm",
+        "family humor",
+        "Father's Day gift",
+        "funny bicycle shirt",
+        "funny dad shirt",
+        "gift for dad",
+        "mountain biking humor"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Moss",
+            "Pepper",
+            "Blue Spruce",
+            "Espresso",
+            "Navy"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Moss-But-Did-You-Die-T-Shirt.webp?v=1796221225",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Pepper-But-Did-You-Die-T-Shirt.webp?v=1796221225",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Blue-Spruce-But-Did-You-Die-T-Shirt.webp?v=1796221225",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Espresso-But-Did-You-Die-T-Shirt.webp?v=1796221225",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Navy-But-Did-You-Die-T-Shirt.webp?v=1796221225",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "352784974016",
+          "name": "⚡ Fully Charged, Rarely Useful",
+          "url": "https://www.thatdadthing.com/collections/%E2%9A%A1-fully-charged-rarely-useful"
+        },
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "482236039360",
+          "name": "New | 🚗 Just Rolled In",
+          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
+        }
+      ]
+    },
+    {
       "id": "8594697879744",
       "name": "Creatively Incorrect T-Shirt",
       "url": "https://www.thatdadthing.com/products/creatively-incorrect-t-shirt",
       "description": "Dad has a diagram explaining why his shelf leans. The Creatively Incorrect shirt is a funny DIY dad gift for the man whose confidence never needs a level.",
       "category": "T-Shirt",
       "datePublished": "2026-06-06T05:07:47-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "confidently wrong",
@@ -486,7 +728,7 @@
       "description": "Dad at Baseball is for the backyard slugger who calls his shot and writes the rules after it lands. A funny baseball dad shirt with big-league confidence.",
       "category": "T-Shirt",
       "datePublished": "2026-10-20T07:01:05-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "backyard baseball",
@@ -553,11 +795,6 @@
           "id": "482090680512",
           "name": "⚠️ Dad at Play",
           "url": "https://www.thatdadthing.com/collections/dad-at-play"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -576,13 +813,260 @@
       }
     },
     {
+      "id": "10320700145856",
+      "name": "Dad At Basketball T-Shirt",
+      "url": "https://www.thatdadthing.com/products/dad-at-basketball-t-shirt",
+      "description": "Dad still calls bank and wants one more game. This basketball dad T-shirt brings the DAD AT PLAY sign to driveway legends. A gift for his next comeback.",
+      "category": "T-Shirt",
+      "datePublished": "2026-11-09T07:00:05-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "basketball dad shirt",
+        "basketball humor",
+        "dad at play",
+        "dad humor tee",
+        "driveway basketball",
+        "family basketball",
+        "gift for dad",
+        "sports dad gift"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Blue Jean",
+            "Pepper",
+            "Blue Spruce",
+            "Moss",
+            "Espresso"
+          ]
+        },
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/dad-at-basketball-t-shirt-blue-jean.webp?v=1794174065",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/dad-at-basketball-t-shirt-pepper.webp?v=1794174069",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/dad-at-basketball-t-shirt-blue-spruce.webp?v=1794174073",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/dad-at-basketball-t-shirt-moss.webp?v=1794174077",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/dad-at-basketball-t-shirt-espresso.webp?v=1794174080",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "482090680512",
+          "name": "⚠️ Dad at Play",
+          "url": "https://www.thatdadthing.com/collections/dad-at-play"
+        },
+        {
+          "id": "482236039360",
+          "name": "New | 🚗 Just Rolled In",
+          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
+        }
+      ]
+    },
+    {
+      "id": "10340525736128",
+      "name": "Dad At Bicycling T-Shirt",
+      "url": "https://www.thatdadthing.com/products/dad-at-bicycling-t-shirt",
+      "description": "Dad said it was a quick ride, then took the long way home. A funny cycling dad gift with a DAD AT PLAY warning sign for the rider who never skips a detour.",
+      "category": "T-Shirt",
+      "datePublished": "2026-11-16T07:00:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "cycling dad shirt",
+        "cycling humor",
+        "Dad At Play",
+        "family humor",
+        "Father's Day gift",
+        "funny dad gift",
+        "sports dad"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Espresso",
+            "Blue Jean",
+            "Pepper",
+            "Blue Spruce",
+            "Moss"
+          ]
+        },
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/dad-at-bicycling-t-shirt-espresso.webp?v=1794664407",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/dad-at-bicycling-t-shirt-blue-jean.webp?v=1794664410",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/dad-at-bicycling-t-shirt-pepper.webp?v=1794664399",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/dad-at-bicycling-t-shirt-blue-spruce.webp?v=1794664404",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/dad-at-bicycling-t-shirt-moss.webp?v=1794664401",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "482090680512",
+          "name": "⚠️ Dad at Play",
+          "url": "https://www.thatdadthing.com/collections/dad-at-play"
+        },
+        {
+          "id": "482236039360",
+          "name": "New | 🚗 Just Rolled In",
+          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
+        }
+      ]
+    },
+    {
+      "id": "10368600768704",
+      "name": "Dad At Bowling T-Shirt",
+      "url": "https://www.thatdadthing.com/products/dad-at-bowling-t-shirt",
+      "description": "Dad said one game, then brought his own ball. This funny bowling dad T-shirt features a DAD AT PLAY warning sign for the guy who always wants another frame.",
+      "category": "T-Shirt",
+      "datePublished": "2026-11-23T07:00:05-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "bowling dad shirt",
+        "bowling humor",
+        "Dad At Play",
+        "family humor",
+        "Father's Day gift",
+        "funny dad gift",
+        "sports dad"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Blue Spruce",
+            "Pepper",
+            "Moss",
+            "Blue Jean",
+            "Espresso"
+          ]
+        },
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Blue_Spruce_-_Dad_At_Bowling_T-Shirt.webp?v=1795341861",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Pepper_-_Dad_At_Bowling_T-Shirt.webp?v=1795341863",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Moss_-_Dad_At_Bowling_T-Shirt.webp?v=1795341866",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Blue_Jean_-_Dad_At_Bowling_T-Shirt.webp?v=1795341869",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Espresso_-_Dad_At_Bowling_T-Shirt.webp?v=1795341871",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "482090680512",
+          "name": "⚠️ Dad at Play",
+          "url": "https://www.thatdadthing.com/collections/dad-at-play"
+        },
+        {
+          "id": "482236039360",
+          "name": "New | 🚗 Just Rolled In",
+          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
+        }
+      ]
+    },
+    {
       "id": "10251027185856",
       "name": "Dad at Football T-Shirt",
       "url": "https://www.thatdadthing.com/products/dad-at-football-t-shirt",
       "description": "Dad brought a football and a full backyard playbook. This funny football dad shirt is for the family MVP whose postgame analysis carries on through dinner.",
       "category": "T-Shirt",
       "datePublished": "2026-10-12T07:00:03-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "backyard football",
@@ -649,11 +1133,6 @@
           "id": "482090680512",
           "name": "⚠️ Dad at Play",
           "url": "https://www.thatdadthing.com/collections/dad-at-play"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -678,7 +1157,7 @@
       "description": "Dad at Golf celebrates the family golfer whose best shot gets better every time he tells it. A funny golf dad gift with confidence well above par, every round.",
       "category": "T-Shirt",
       "datePublished": "2026-10-30T07:00:03-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "Dad At Play",
@@ -745,11 +1224,6 @@
           "id": "482090680512",
           "name": "⚠️ Dad at Play",
           "url": "https://www.thatdadthing.com/collections/dad-at-play"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -774,7 +1248,7 @@
       "description": "A funny soccer dad shirt for the backyard legend who narrates his own goals. Dad at Soccer celebrates the man whose one more shot always goes to extra time.",
       "category": "T-Shirt",
       "datePublished": "2026-10-05T07:01:00-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "backyard soccer",
@@ -811,24 +1285,24 @@
       ],
       "images": [
         {
-          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Pepper_-_Dad-At-Soccer-T-Shirt.webp?v=1791025816",
-          "alt": "Pepper T-shirt with \"DAD AT PLAY\" in a yellow diamond warning sign featuring a black soccer player and ball."
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Pepper-Dad-At-Soccer-T-Shirt-v2.webp?v=1794039155",
+          "alt": ""
         },
         {
-          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Blue-Spruce_-_Dad-At-Soccer-T-Shirt.webp?v=1791025853",
-          "alt": "Blue Spruce T-shirt with \"DAD AT PLAY\" in a yellow diamond warning sign featuring a black soccer player and ball."
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Blue-Spruce-Dad-At-Soccer-T-Shirt-v2.webp?v=1794039168",
+          "alt": ""
         },
         {
-          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Navy_-_Dad-At-Soccer-T-Shirt.webp?v=1791025875",
-          "alt": "Navy T-shirt with \"DAD AT PLAY\" in a yellow diamond warning sign featuring a black soccer player and ball."
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Navy-Dad-At-Soccer-T-Shirt-v2.webp?v=1794039172",
+          "alt": ""
         },
         {
-          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Moss_-_Dad-At-Soccer-T-Shirt.webp?v=1791025908",
-          "alt": "Moss T-shirt with \"DAD AT PLAY\" in a yellow diamond warning sign featuring a black soccer player and ball."
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Moss-Dad-At-Soccer-T-Shirt-v2.webp?v=1794039177",
+          "alt": ""
         },
         {
-          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Black_-_Dad-At-Soccer-T-Shirt.webp?v=1791025915",
-          "alt": "Black T-shirt with \"DAD AT PLAY\" in a yellow diamond warning sign featuring a black soccer player and ball."
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Black-Dad-At-Soccer-T-Shirt-v2.webp?v=1794039180",
+          "alt": ""
         }
       ],
       "collections": [
@@ -841,11 +1315,6 @@
           "id": "482090680512",
           "name": "⚠️ Dad at Play",
           "url": "https://www.thatdadthing.com/collections/dad-at-play"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -864,13 +1333,259 @@
       }
     },
     {
+      "id": "10400021840064",
+      "name": "Dad At Tennis T-Shirt",
+      "url": "https://www.thatdadthing.com/products/dad-at-tennis-t-shirt",
+      "description": "Game, set, Dad! This funny tennis dad T-shirt features the yellow DAD AT PLAY warning sign. A perfect gift for the dad who never plays just for fun.",
+      "category": "T-Shirt",
+      "datePublished": "2026-11-30T07:53:01-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "Dad At Play",
+        "family humor",
+        "Father's Day gift",
+        "funny dad gift",
+        "sports dad",
+        "tennis dad shirt",
+        "tennis humor"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Blue Jean",
+            "Blue Spruce",
+            "Moss",
+            "Pepper",
+            "Espresso"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Blue_Jean_-_Dad_At_Tennis_T-Shirt.webp?v=1796040870",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Blue_Spruce_-_Dad_At_Tennis_T-Shirt.webp?v=1796040879",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Moss_-_Dad_At_Tennis_T-Shirt.webp?v=1796040874",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Pepper_-_Dad_At_Tennis_T-Shirt.webp?v=1796040867",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Espresso_-_Dad_At_Tennis_T-Shirt.webp?v=1796040876",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "482090680512",
+          "name": "⚠️ Dad at Play",
+          "url": "https://www.thatdadthing.com/collections/dad-at-play"
+        },
+        {
+          "id": "482236039360",
+          "name": "New | 🚗 Just Rolled In",
+          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
+        }
+      ]
+    },
+    {
+      "id": "10359863345344",
+      "name": "Define Nice T-Shirt",
+      "url": "https://www.thatdadthing.com/products/define-nice-t-shirt",
+      "description": "Dear Santa, Define Nice. This funny Christmas dad T-shirt is for the man who questions Santa's nice list and believes every holiday rule needs clarification.",
+      "category": "T-Shirt",
+      "datePublished": "2026-11-20T07:00:05-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "Christmas gift for dad",
+        "dad holiday humor",
+        "Dear Santa shirt",
+        "define nice shirt",
+        "funny Christmas dad shirt",
+        "funny husband gift",
+        "nice list joke",
+        "sarcastic Christmas tee"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Brick",
+            "Moss",
+            "Pepper",
+            "Blue Spruce",
+            "Navy"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Brick_-_Define_Nice_T-Shirt.webp?v=1795178524",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Moss_-_Define_Nice_T-Shirt.webp?v=1795178629",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Pepper_-_Define_Nice_T-Shirt.webp?v=1795178629",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Blue_Spruce_-_Define_Nice_T-Shirt.webp?v=1795178629",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Navy_-_Define_Nice_T-Shirt.webp?v=1795178629",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "352785203392",
+          "name": "🎄 Dad's Favorite Season to Complain About",
+          "url": "https://www.thatdadthing.com/collections/%F0%9F%8E%84-dads-favorite-season-to-complain-about"
+        },
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "482236039360",
+          "name": "New | 🚗 Just Rolled In",
+          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
+        }
+      ]
+    },
+    {
+      "id": "10356291272896",
+      "name": "Departure Checklist T-Shirt",
+      "url": "https://www.thatdadthing.com/products/departure-checklist-t-shirt",
+      "description": "The Departure Checklist T-Shirt is a funny dad gift for the guy with his keys and wallet ready while the family's still looking for shoes. I'll be in the car.",
+      "category": "T-Shirt",
+      "datePublished": "2026-11-19T07:00:05-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "dad humor t-shirt",
+        "departure checklist t-shirt",
+        "family road trip shirt",
+        "funny dad gift",
+        "funny dad t-shirt",
+        "I'll be in the car"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Pepper",
+            "Navy",
+            "Black",
+            "Espresso",
+            "Moss"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Pepper_-_Departure_Checklist_T-Shirt.webp?v=1795013456",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Navy_-_Departure_Checklist_T-Shirt.webp?v=1795013459",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Black_-_Departure_Checklist_T-Shirt.webp?v=1795013462",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Espresso_-_Departure_Checklist_T-Shirt.webp?v=1795013465",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Moss_-_Departure_Checklist_T-Shirt.webp?v=1795013469",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "352785170624",
+          "name": "🚗 Are We There Yet? (No.)",
+          "url": "https://www.thatdadthing.com/collections/%F0%9F%9A%97-are-we-there-yet-no"
+        },
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "482236039360",
+          "name": "New | 🚗 Just Rolled In",
+          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
+        }
+      ]
+    },
+    {
       "id": "10269704618176",
       "name": "Deter Gents T-Shirt",
       "url": "https://www.thatdadthing.com/products/deter-gents-t-shirt",
       "description": "Meet the Deter Gents T-Shirt, a laundry pun for Dad and his perfectly timed groans. A funny gift for the man who can turn any chore into a family eye-roll.",
       "category": "T-Shirt",
       "datePublished": "2026-10-15T07:00:06-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "dad joke shirt",
@@ -938,11 +1653,6 @@
           "id": "352721109184",
           "name": "😄 Groan & Bear It",
           "url": "https://www.thatdadthing.com/collections/dad-jokes"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -967,7 +1677,7 @@
       "description": "Sorry. Did I just say that out loud? A funny dad shirt for the man whose inside voice keeps joining family dinner. Find his next gift at That Dad Thing.",
       "category": "T-Shirt",
       "datePublished": "2026-10-19T07:01:31-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "Dadisms",
@@ -1040,11 +1750,6 @@
           "id": "352721109184",
           "name": "😄 Groan & Bear It",
           "url": "https://www.thatdadthing.com/collections/dad-jokes"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -1063,13 +1768,98 @@
       }
     },
     {
+      "id": "10325259550912",
+      "name": "Director of Doorstep Dining T-Shirt",
+      "url": "https://www.thatdadthing.com/products/director-of-doorstep-dining-t-shirt",
+      "description": "Meet the Director of Doorstep Dining T-Shirt, a funny delivery dad gift for the Uber Eats or DoorDash driver who treats every bag of fries like a mission.",
+      "category": "T-Shirt",
+      "datePublished": "2026-11-11T07:00:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "dad humor tee",
+        "delivery driver shirt",
+        "DoorDash driver gift",
+        "Doorstep Dining",
+        "food delivery dad",
+        "funny dad shirt",
+        "gift for dad",
+        "gig worker humor",
+        "husband gift",
+        "Uber Eats driver gift"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Blue Spruce",
+            "Navy",
+            "Moss",
+            "Black",
+            "Espresso"
+          ]
+        },
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/BlueSpruce-DirectorofDoorstepDining-T-Shirt.webp?v=1794349884",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Navy-DirectorofDoorstepDining-T-Shirt.webp?v=1794349883",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Moss-DirectorofDoorstepDining-T-Shirt.webp?v=1794349883",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Black-DirectorofDoorstepDining-T-Shirt.webp?v=1794349883",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Espresso-DirectorofDoorstepDining-T-Shirt.webp?v=1794349883",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "352721109184",
+          "name": "😄 Groan & Bear It",
+          "url": "https://www.thatdadthing.com/collections/dad-jokes"
+        },
+        {
+          "id": "482236039360",
+          "name": "New | 🚗 Just Rolled In",
+          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
+        }
+      ]
+    },
+    {
       "id": "8735218565312",
       "name": "Disappointing T-Shirt",
       "url": "https://www.thatdadthing.com/products/disappointing-t-shirt",
       "description": "Head & Shoulders but no Knees & Toes body wash? Dad has questions. A funny dad joke shirt for the man who turns the shampoo aisle into his own comedy routine.",
       "category": "T-Shirt",
       "datePublished": "2026-09-16T13:48:33-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "body wash joke",
@@ -1159,7 +1949,7 @@
       "description": "Don't Let It Hit Ya: a funny dad shirt for the man who always gets the last word. Give his legendary doorway farewell a permanent place in the family rotation.",
       "category": "T-Shirt",
       "datePublished": "2026-11-03T07:00:05-05:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "dad sayings",
@@ -1226,11 +2016,6 @@
           "id": "352721109184",
           "name": "😄 Groan & Bear It",
           "url": "https://www.thatdadthing.com/collections/dad-jokes"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -1245,13 +2030,98 @@
       }
     },
     {
+      "id": "10440090976448",
+      "name": "Found It T-Shirt",
+      "url": "https://www.thatdadthing.com/products/found-it-t-shirt",
+      "description": "The Found It T-Shirt is a funny golf shirt for dads who lose one ball and find another. Join the Community Ball Exchange Program. A hilarious gift for golfers.",
+      "category": "T-Shirt",
+      "datePublished": "2026-12-08T07:00:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "dad at golf",
+        "dad logic",
+        "Father's Day gift",
+        "funny dad shirt",
+        "funny golf shirt",
+        "golf dad",
+        "golf humor",
+        "golfer gift",
+        "lost golf ball",
+        "sports dad"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Blue Spruce",
+            "Moss",
+            "Navy",
+            "Pepper",
+            "Brick"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Blue_Spruce_-_Found_It_T-Shirt.webp?v=1796723750",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Moss_-_Found_It_T-Shirt.webp?v=1796723749",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Navy_-_Found_It_T-Shirt.webp?v=1796723749",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Pepper_-_Found_It_T-Shirt.webp?v=1796723749",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Brick_-_Found_It_T-Shirt.webp?v=1796723750",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "482090680512",
+          "name": "⚠️ Dad at Play",
+          "url": "https://www.thatdadthing.com/collections/dad-at-play"
+        },
+        {
+          "id": "482236039360",
+          "name": "New | 🚗 Just Rolled In",
+          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
+        }
+      ]
+    },
+    {
       "id": "8599662788800",
       "name": "Funny Dad Names T-Shirt",
       "url": "https://www.thatdadthing.com/products/funny-dad-names-t-shirt",
       "description": "Funny Dad Names shirt for the man who answers to Dad, Chief, Hey You, and a few unprintable options. A gift for the guy everyone calls when something breaks.",
       "category": "T-Shirt",
       "datePublished": "2026-06-10T04:32:48-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "dad jokes",
@@ -1334,13 +2204,176 @@
       }
     },
     {
+      "id": "10323241074880",
+      "name": "Go Ask Your Mother T-Shirt",
+      "url": "https://www.thatdadthing.com/products/go-ask-your-mother-t-shirt",
+      "description": "The \"Go Ask Your Mother\" T-shirt puts Dad's favorite four-word answer in turquoise varsity lettering. A funny gift for the dad who knows when to delegate.",
+      "category": "T-Shirt",
+      "datePublished": "2026-11-10T07:00:08-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "because i said so",
+        "dad sayings",
+        "family humor",
+        "funny dad shirt",
+        "gift for dad",
+        "go ask your mother",
+        "retro varsity"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Espresso",
+            "Navy",
+            "Pepper",
+            "Blue Spruce",
+            "Moss"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Go_Ask_Your_Mother_-_T-Shirt_-_Espresso.webp?v=1794245064",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Go_Ask_Your_Mother_-_T-Shirt_-_Navy.webp?v=1794245069",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Go_Ask_Your_Mother_-_T-Shirt_-_Pepper.webp?v=1794245072",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Go_Ask_Your_Mother_-_T-Shirt_-_Blue_Spruce.webp?v=1794245076",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Go_Ask_Your_Mother_-_T-Shirt_-_Moss.webp?v=1794245080",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "352784941248",
+          "name": "🧠 Because I Said So",
+          "url": "https://www.thatdadthing.com/collections/because-i-said-so"
+        },
+        {
+          "id": "482236039360",
+          "name": "New | 🚗 Just Rolled In",
+          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
+        }
+      ]
+    },
+    {
+      "id": "10377182281920",
+      "name": "Holiday Calories Don't Count T-Shirt",
+      "url": "https://www.thatdadthing.com/products/holiday-calories-dont-count-t-shirt",
+      "description": "Funny holiday T-shirt for dads who believe Thanksgiving seconds, Christmas cookies, and extra pie don't count. Dad-approved seasonal humor.",
+      "category": "T-Shirt",
+      "datePublished": "2026-11-26T07:00:03-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "dad humor",
+        "funny Christmas dad shirt",
+        "funny holiday dad shirt",
+        "holiday calories don't count shirt",
+        "holiday food humor",
+        "Thanksgiving dad shirt"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Navy",
+            "Pepper",
+            "Espresso",
+            "Blue Spruce",
+            "Brick"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/holiday-calories-dont-count-navy.webp?v=1795610605",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/holiday-calories-dont-count-pepper.webp?v=1795610619",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/holiday-calories-dont-count-espresso.webp?v=1795610613",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/holiday-calories-dont-count-blue-spruce.webp?v=1795610624",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/holiday-calories-dont-count-brick.webp?v=1795610615",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "352785203392",
+          "name": "🎄 Dad's Favorite Season to Complain About",
+          "url": "https://www.thatdadthing.com/collections/%F0%9F%8E%84-dads-favorite-season-to-complain-about"
+        },
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "482236039360",
+          "name": "New | 🚗 Just Rolled In",
+          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
+        }
+      ]
+    },
+    {
       "id": "8734396612800",
       "name": "Horrible Idea T-Shirt",
       "url": "https://www.thatdadthing.com/products/horrible-idea-t-shirt",
       "description": "Horrible Idea dad shirt for the man who knows better and still asks what time. A funny gift for Dad, already warming up for the race he said nobody should run.",
       "category": "T-Shirt",
       "datePublished": "2026-09-16T13:48:20-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "dad logic",
@@ -1434,7 +2467,7 @@
       "description": "Dad retired from bussing tables years ago. His family never got the memo. The Household Dish Collector T-Shirt celebrates Dad's never-ending dish duty.",
       "category": "T-Shirt",
       "datePublished": "2026-10-16T07:00:07-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "busboy humor",
@@ -1501,11 +2534,6 @@
           "id": "352784941248",
           "name": "🧠 Because I Said So",
           "url": "https://www.thatdadthing.com/collections/because-i-said-so"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -1524,13 +2552,179 @@
       }
     },
     {
+      "id": "10327641194688",
+      "name": "I Bought The Album T-Shirt",
+      "url": "https://www.thatdadthing.com/products/i-bought-the-album-t-shirt",
+      "description": "Dad bought the vinyl, cassette, CD, and MP3. Now he streams the same songs. This funny music dad T-shirt is a gift for the guy who still turns up the solo.",
+      "category": "T-Shirt",
+      "datePublished": "2026-11-12T07:00:02-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "cassette tape",
+        "CD collection",
+        "funny music shirt",
+        "MP3 nostalgia",
+        "music dad",
+        "music dad gift",
+        "streaming humor",
+        "vinyl record"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Black",
+            "Pepper",
+            "Navy",
+            "Espresso",
+            "Blue Spruce"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Black_-_I_Bought_The_Album_T-Shirt.webp?v=1794419208",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Pepper_-_I_Bought_The_Album_T-Shirt.webp?v=1794419211",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Navy_-_I_Bought_The_Album_T-Shirt.webp?v=1794419216",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Espresso_-_I_Bought_The_Album_T-Shirt.webp?v=1794419219",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Blue_Spruce_-_I_Bought_The_Album_T-Shirt.webp?v=1794419224",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "352721109184",
+          "name": "😄 Groan & Bear It",
+          "url": "https://www.thatdadthing.com/collections/dad-jokes"
+        },
+        {
+          "id": "482236039360",
+          "name": "New | 🚗 Just Rolled In",
+          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
+        }
+      ]
+    },
+    {
+      "id": "10359863836864",
+      "name": "I Can Explain T-Shirt",
+      "url": "https://www.thatdadthing.com/products/i-can-explain-t-shirt",
+      "description": "Dear Santa, I Can Explain. A funny Christmas dad T-shirt for the man with an answer for every naughty list accusation. A holiday gift with classic Dad sarcasm.",
+      "category": "T-Shirt",
+      "datePublished": "2026-11-20T07:00:06-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "Christmas gift for dad",
+        "dad holiday humor",
+        "Dear Santa shirt",
+        "funny Christmas dad shirt",
+        "funny husband gift",
+        "I can explain shirt",
+        "naughty list joke",
+        "sarcastic Christmas tee"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Moss",
+            "Brick",
+            "Pepper",
+            "Blue Spruce",
+            "Navy"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Moss_-_I_Can_Explain_T-Shirt.webp?v=1795178628",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Brick_-_I_Can_Explain_T-Shirt.webp?v=1795178629",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Pepper_-_I_Can_Explain_T-Shirt.webp?v=1795178628",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Blue_Spruce_-_I_Can_Explain_T-Shirt.webp?v=1795178630",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Navy_-_I_Can_Explain_T-Shirt.webp?v=1795178630",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "352785203392",
+          "name": "🎄 Dad's Favorite Season to Complain About",
+          "url": "https://www.thatdadthing.com/collections/%F0%9F%8E%84-dads-favorite-season-to-complain-about"
+        },
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "482236039360",
+          "name": "New | 🚗 Just Rolled In",
+          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
+        }
+      ]
+    },
+    {
       "id": "8617233776832",
       "name": "I Smell Birthday Cake T-Shirt",
       "url": "https://www.thatdadthing.com/products/i-smell-birthday-cake-t-shirt",
       "description": "I Smell Birthday Cake is for Dad, who was full until the frosting arrived. A funny birthday dad shirt for the man volunteering to even up every slice of cake.",
       "category": "T-Shirt",
       "datePublished": "2026-09-25T08:51:55-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "birthday cake shirt",
@@ -1616,13 +2810,170 @@
       }
     },
     {
+      "id": "10373451841728",
+      "name": "If You Can't Say Anything Nice T-Shirt",
+      "url": "https://www.thatdadthing.com/products/if-you-cant-say-anything-nice-t-shirt",
+      "description": "Dad knows the original saying. He just prefers his version. A funny sarcastic dad T-shirt for men who have officially retired from sugarcoating things.",
+      "category": "T-Shirt",
+      "datePublished": "2026-11-25T07:00:02-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "Blunt dad shirt",
+        "Funny dad sayings",
+        "Funny sarcastic dad shirt",
+        "Sarcastic graphic tee",
+        "Unfiltered dad humor"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Pepper",
+            "Navy",
+            "Blue Spruce",
+            "Black",
+            "Moss"
+          ]
+        },
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Pepper-If-You-Cant-Say-Anything-Nice-T-Shirt.webp?v=1795539411",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Navy-If-You-Cant-Say-Anything-Nice-T-Shirt.webp?v=1795539430",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Blue-Spruce-If-You-Cant-Say-Anything-Nice-T-Shirt.webp?v=1795539441",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Black-If-You-Cant-Say-Anything-Nice-T-Shirt.webp?v=1795539436",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Moss-If-You-Cant-Say-Anything-Nice-T-Shirt.webp?v=1795539433",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "352785006784",
+          "name": "📖 The Gospel According to Dad",
+          "url": "https://www.thatdadthing.com/collections/%F0%9F%93%96-the-gospel-according-to-dad"
+        },
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "482236039360",
+          "name": "New | 🚗 Just Rolled In",
+          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
+        }
+      ]
+    },
+    {
+      "id": "10313418309824",
+      "name": "I'll Have My Usual T-Shirt",
+      "url": "https://www.thatdadthing.com/products/ill-have-my-usual-t-shirt",
+      "description": "Shop the I'll Have My Usual T-Shirt, a funny dad shirt for the man who orders like a regular everywhere. His family knows the order. The new server does not.",
+      "category": "T-Shirt",
+      "datePublished": "2026-11-05T07:00:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "dad logic",
+        "family dinner",
+        "funny dad shirt",
+        "gift for dad",
+        "husband gift",
+        "restaurant humor",
+        "vintage typography"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Espresso",
+            "Pepper",
+            "Blue Spruce",
+            "Moss",
+            "Navy"
+          ]
+        },
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/ill-have-my-usual-t-shirt-espresso.webp?v=1793716889",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/ill-have-my-usual-t-shirt-pepper.webp?v=1793716889",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/ill-have-my-usual-t-shirt-blue-spruce.webp?v=1793716889",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/ill-have-my-usual-t-shirt-moss.webp?v=1793716890",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/ill-have-my-usual-t-shirt-navy.webp?v=1793716889",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "352721109184",
+          "name": "😄 Groan & Bear It",
+          "url": "https://www.thatdadthing.com/collections/dad-jokes"
+        }
+      ]
+    },
+    {
       "id": "10280212037824",
       "name": "I'm Not A Quitter T-Shirt",
       "url": "https://www.thatdadthing.com/products/im-not-a-quitter-coffee-t-shirt",
       "description": "For the dad who fixes everything after his first cup. I'm Not A Quitter brings coffee humor to his daily ritual. Quitting isn't on the menu, but refills are.",
       "category": "T-Shirt",
       "datePublished": "2026-10-23T07:00:03-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "coffee lover",
@@ -1689,11 +3040,6 @@
           "id": "315543060672",
           "name": "📚 The Full Dad-a-Log™",
           "url": "https://www.thatdadthing.com/collections/all"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -1718,7 +3064,7 @@
       "description": "It's Not a Bug. It's a Feature. A funny tech dad shirt for the household fixer whose repairs come with special instructions and a firm belief in user error.",
       "category": "T-Shirt",
       "datePublished": "2026-10-13T07:00:07-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "bug feature",
@@ -1785,11 +3131,6 @@
           "id": "352721109184",
           "name": "😄 Groan & Bear It",
           "url": "https://www.thatdadthing.com/collections/dad-jokes"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -1808,13 +3149,95 @@
       }
     },
     {
+      "id": "10369487503552",
+      "name": "Jingle Some Of The Way T-Shirt",
+      "url": "https://www.thatdadthing.com/products/jingle-some-of-the-way-t-shirt",
+      "description": "Dad loves Christmas, but decorating is another story. This funny Christmas Dad T-shirt celebrates holiday spirit without all the extra effort.",
+      "category": "T-Shirt",
+      "datePublished": "2026-11-24T07:00:02-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "Christmas Dad",
+        "Christmas Lights",
+        "Dad's Favorite Season",
+        "Dry Snark",
+        "Funny Christmas Shirt",
+        "Funny Dad Gifts",
+        "Holiday Humor"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Ivory",
+            "White",
+            "Chambray",
+            "Bay",
+            "Butter"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Ivory-JingleSomeOfTheWayT-Shirt.webp?v=1795419993",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/White-JingleSomeOfTheWayT-Shirt.webp?v=1795419993",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Chambray-JingleSomeOfTheWayT-Shirt.webp?v=1795419993",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Bay-JingleSomeOfTheWayT-Shirt.webp?v=1795419993",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Butter-JingleSomeOfTheWayT-Shirt.webp?v=1795486295",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "352785203392",
+          "name": "🎄 Dad's Favorite Season to Complain About",
+          "url": "https://www.thatdadthing.com/collections/%F0%9F%8E%84-dads-favorite-season-to-complain-about"
+        },
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "482236039360",
+          "name": "New | 🚗 Just Rolled In",
+          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
+        }
+      ]
+    },
+    {
       "id": "8751362965696",
       "name": "Kept The Receipt T-Shirt",
       "url": "https://www.thatdadthing.com/products/kept-the-receipt-t-shirt",
       "description": "Been there, done that, kept the receipt. A funny dad saying shirt for the man whose stories come with dates, prices, and a drawer full of supporting evidence.",
       "category": "T-Shirt",
       "datePublished": "2026-09-25T08:51:49-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "dad sayings",
@@ -1905,7 +3328,7 @@
       "description": "King For The Day gives Dad the royal treatment, until midnight. A funny birthday or Father's Day gift for the man whose reign usually ends in a well-earned nap.",
       "category": "T-Shirt",
       "datePublished": "2026-06-06T05:09:08-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "birthday dad",
@@ -1993,7 +3416,7 @@
       "description": "Lawn Enforcement T-Shirt for the dad inspecting his stripes while the family waits in the car. A funny lawn care gift for the man who puts crabgrass on notice.",
       "category": "T-Shirt",
       "datePublished": "2026-09-25T08:52:11-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "crabgrass joke",
@@ -2085,7 +3508,7 @@
       "description": "Lawn Stripes is for the dad who finishes mowing, then spends all afternoon admiring his work. A funny lawn dad shirt for the family's biggest fresh-cut fan.",
       "category": "T-Shirt",
       "datePublished": "2026-09-30T07:00:03-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "funny lawn shirt",
@@ -2177,7 +3600,7 @@
       "description": "Dad's answer to every \"How's it going?\" is \"Livin' the dream, baby.\" A funny dad T-shirt for the man who says it with a grin, a sigh, or a little of both.",
       "category": "T-Shirt",
       "datePublished": "2026-10-29T07:01:32-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "dad humor",
@@ -2245,11 +3668,6 @@
           "id": "315543060672",
           "name": "📚 The Full Dad-a-Log™",
           "url": "https://www.thatdadthing.com/collections/all"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -2274,7 +3692,7 @@
       "description": "For the dad who's not quite crushing it today, the Maybe I'll Just Crinkle It T-Shirt delivers dry humor and a more achievable plan of attack.",
       "category": "T-Shirt",
       "datePublished": "2026-11-02T07:00:04-05:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "crinkle it shirt",
@@ -2342,11 +3760,6 @@
           "id": "352721109184",
           "name": "😄 Groan & Bear It",
           "url": "https://www.thatdadthing.com/collections/dad-jokes"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -2371,7 +3784,7 @@
       "description": "My Worst Enema autocorrect dad joke shirt for the man whose texts become family folklore. Dad blames his phone. The group chat is already saving screenshots.",
       "category": "T-Shirt",
       "datePublished": "2026-09-16T13:48:48-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "autocorrect",
@@ -2455,13 +3868,91 @@
       }
     },
     {
+      "id": "10312154054848",
+      "name": "Hand in It T-Shirt",
+      "url": "https://www.thatdadthing.com/products/napoleon-had-a-hand-in-it-t-shirt",
+      "description": "Dad never lets a history lesson go without a punchline. Shop the Hand in It T-Shirt, a Napoleon pun for the history buff who gets a groan from the whole family.",
+      "category": "T-Shirt",
+      "datePublished": "2026-11-04T09:43:31-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "dad joke",
+        "family humor",
+        "gift for dad",
+        "graphic tee",
+        "history buff gift",
+        "history pun",
+        "husband gift",
+        "Napoleon shirt"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Pepper",
+            "Blue Spruce",
+            "Navy",
+            "Moss",
+            "Espresso"
+          ]
+        },
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/hand-in-it-t-shirt-pepper.webp?v=1793649649",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/hand-in-it-t-shirt-blue-spruce.webp?v=1793649654",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/hand-in-it-t-shirt-navy.webp?v=1793649657",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/hand-in-it-t-shirt-moss.webp?v=1793649661",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/hand-in-it-t-shirt-espresso.webp?v=1793649664",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "352721109184",
+          "name": "😄 Groan & Bear It",
+          "url": "https://www.thatdadthing.com/collections/dad-jokes"
+        }
+      ]
+    },
+    {
       "id": "8732688220352",
       "name": "No Directions T-Shirt",
       "url": "https://www.thatdadthing.com/products/no-directions-t-shirt",
       "description": "No Directions celebrates Dad's road trip confidence and shortcuts nobody requested. A funny dad shirt for the man waiting for the Earth to deliver him on time.",
       "category": "T-Shirt",
       "datePublished": "2026-09-16T13:48:11-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "dad logic",
@@ -2557,7 +4048,7 @@
       "description": "Dad's kind of one night stand comes with a lamp, a book and room for his glasses. A funny dad T-shirt for the man whose best material is right beside the bed.",
       "category": "T-Shirt",
       "datePublished": "2026-10-28T07:00:02-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "bedside table humor",
@@ -2625,11 +4116,6 @@
           "id": "352721109184",
           "name": "😄 Groan & Bear It",
           "url": "https://www.thatdadthing.com/collections/dad-jokes"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -2654,7 +4140,7 @@
       "description": "Original Wireless is a funny vinyl dad shirt for the man who spots a 45 RPM adapter and starts a listening party. One quick question, an afternoon of music.",
       "category": "T-Shirt",
       "datePublished": "2026-09-16T13:47:52-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "45 RPM adapter",
@@ -2741,7 +4227,7 @@
       "description": "Paper View is Dad's favorite origami joke, delivered with a straight face and repeated at dinner. A funny dad joke shirt for the man who lives for the groans.",
       "category": "T-Shirt",
       "datePublished": "2026-10-09T07:00:05-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "dad joke shirt",
@@ -2811,11 +4297,6 @@
           "id": "352721109184",
           "name": "😄 Groan & Bear It",
           "url": "https://www.thatdadthing.com/collections/dad-jokes"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -2840,7 +4321,7 @@
       "description": "Periodic Sarcasm is for the dad whose straight-faced answers always get a reaction. A funny science dad shirt with a periodic table pun the family knows well.",
       "category": "T-Shirt",
       "datePublished": "2026-09-28T07:00:05-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "chemistry joke",
@@ -2937,7 +4418,7 @@
       "description": "Strategic Relocation Consultant gives Dad a title worthy of every airport run and extra stop. A funny rideshare driver shirt for the family's route expert.",
       "category": "T-Shirt",
       "datePublished": "2026-10-07T07:00:01-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "Comfort Colors 1717",
@@ -3005,11 +4486,6 @@
           "id": "315543060672",
           "name": "📚 The Full Dad-a-Log™",
           "url": "https://www.thatdadthing.com/collections/all"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -3034,7 +4510,7 @@
       "description": "Retirement Jokes is for Dad, whose calendar is clear and punchlines are fully booked. A funny retirement gift for the man with all day to tell that one again.",
       "category": "T-Shirt",
       "datePublished": "2026-05-31T19:35:08-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "dad joke shirt",
@@ -3123,7 +4599,7 @@
       "description": "Dad remembers everything - except where he put his glasses. A funny, relatable memory joke T-shirt for dads. Great for Father's Day, birthdays and Christmas.",
       "category": "T-Shirt",
       "datePublished": "2026-10-22T12:47:59-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "dad memory joke",
@@ -3189,11 +4665,6 @@
           "id": "352721109184",
           "name": "😄 Groan & Bear It",
           "url": "https://www.thatdadthing.com/collections/dad-jokes"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -3221,7 +4692,7 @@
       "description": "Dad handles unsolicited advice with a grin, a polite Bud, and a firm grip on the tongs. Stay In Your Lane shirt for the family's favorite backyard authority.",
       "category": "T-Shirt",
       "datePublished": "2026-10-06T07:00:04-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "dad sayings",
@@ -3288,11 +4759,6 @@
           "id": "315543060672",
           "name": "📚 The Full Dad-a-Log™",
           "url": "https://www.thatdadthing.com/collections/all"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -3317,7 +4783,7 @@
       "description": "The Original Source celebrates Dad-A-Base advice, extra stories, and a quick look under the hood. A funny dad shirt for the man whose answers come with care.",
       "category": "T-Shirt",
       "datePublished": "2026-06-17T18:43:34-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "dad wisdom",
@@ -3410,7 +4876,7 @@
       "description": "The Shortcut T-Shirt celebrates Dad's scenic-route confidence. A funny road trip gift for the man who knows faster and better are not always the same thing.",
       "category": "T-Shirt",
       "datePublished": "2026-10-27T07:56:36-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "dad shortcuts",
@@ -3478,11 +4944,6 @@
           "id": "315543060672",
           "name": "📚 The Full Dad-a-Log™",
           "url": "https://www.thatdadthing.com/collections/all"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -3501,13 +4962,91 @@
       }
     },
     {
+      "id": "10315610947776",
+      "name": "The Sink Disagreed T-Shirt",
+      "url": "https://www.thatdadthing.com/products/the-sink-disagreed-t-shirt",
+      "description": "The recipe promised one pan. Dad counted the rest. A funny cooking shirt for dads who serve dinner with a side of commentary and a sink full of evidence.",
+      "category": "T-Shirt",
+      "datePublished": "2026-11-06T07:00:03-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "cooking humor",
+        "family humor",
+        "funny dad shirt",
+        "gift for dad",
+        "husband gift",
+        "kitchen cleanup",
+        "one pan dinner",
+        "Relatable Chaos"
+      ],
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Blue Spruce",
+            "Pepper",
+            "Navy",
+            "Moss",
+            "Espresso"
+          ]
+        },
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/the-sink-disagreed-t-shirt-blue-spruce.webp?v=1793813954",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/the-sink-disagreed-t-shirt-pepper.webp?v=1793813965",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/the-sink-disagreed-t-shirt-navy.webp?v=1793813969",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/the-sink-disagreed-t-shirt-moss.webp?v=1793813973",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/the-sink-disagreed-t-shirt-espresso.webp?v=1793813977",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "352721109184",
+          "name": "😄 Groan & Bear It",
+          "url": "https://www.thatdadthing.com/collections/dad-jokes"
+        }
+      ]
+    },
+    {
       "id": "10257048240320",
       "name": "Tunnel Champion T-Shirt",
       "url": "https://www.thatdadthing.com/products/tunnel-champion-t-shirt",
       "description": "Every family road trip has a Tunnel Champion. Dad holds his breath, makes the rules, and stays undefeated in a competition nobody else remembers entering.",
       "category": "T-Shirt",
       "datePublished": "2026-10-08T07:00:07-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "dad bragging rights",
@@ -3577,11 +5116,6 @@
           "id": "315543060672",
           "name": "📚 The Full Dad-a-Log™",
           "url": "https://www.thatdadthing.com/collections/all"
-        },
-        {
-          "id": "482236039360",
-          "name": "New | 🚗 Just Rolled In",
-          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
         }
       ],
       "tones": [
@@ -3606,7 +5140,7 @@
       "description": "Dad laughs at the family impressions, then corrects their delivery. I Resemble That Remark is a funny dad shirt for the man who knows his own material.",
       "category": "T-Shirt",
       "datePublished": "2026-06-03T12:43:10-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "dad pride",
@@ -3687,13 +5221,260 @@
       }
     },
     {
+      "id": "10341930369216",
+      "name": "Weird Dad T-Shirt",
+      "url": "https://www.thatdadthing.com/products/weird-dad-t-shirt",
+      "description": "The Weird Dad T-Shirt is a funny gift for the dad who turns school pickup into a royal procession. Retro lettering for the guy who lives for the eye rolls.",
+      "category": "T-Shirt",
+      "datePublished": "2026-11-17T07:00:01-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "comfort colors 1717",
+        "dad humor tee",
+        "embarrassing dad",
+        "family humor",
+        "funny dad shirt",
+        "gift for dad",
+        "retro dad shirt",
+        "school pickup",
+        "weird dad"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Blue Spruce",
+            "Black",
+            "Navy",
+            "Espresso",
+            "Ivory"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Blue_Spruce_-_Weird_Dad_-_T-Shirt.webp?v=1794728384",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Black_-_Weird_Dad_-_T-Shirt.webp?v=1794728384",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Navy_-_Weird_Dad_-_T-Shirt.webp?v=1794728384",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Espresso_-_Weird_Dad_-_T-Shirt.webp?v=1794728384",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Ivory_-_Weird_Dad_-_T-Shirt.webp?v=1794728384",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "352721109184",
+          "name": "😄 Groan & Bear It",
+          "url": "https://www.thatdadthing.com/collections/dad-jokes"
+        },
+        {
+          "id": "482236039360",
+          "name": "New | 🚗 Just Rolled In",
+          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
+        }
+      ]
+    },
+    {
+      "id": "10323232620736",
+      "name": "What Did Mom Say T-Shirt",
+      "url": "https://www.thatdadthing.com/products/what-did-mom-say-t-shirt",
+      "description": "The \"What Did Mom Say?\" T-shirt puts Dad's first question in bold varsity lettering. A funny gift for the dad who always checks the chain of command.",
+      "category": "T-Shirt",
+      "datePublished": "2026-11-10T07:00:07-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "because i said so",
+        "dad sayings",
+        "family humor",
+        "funny dad shirt",
+        "gift for dad",
+        "retro varsity",
+        "what did mom say"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Navy",
+            "Blue Spruce",
+            "Moss",
+            "Pepper",
+            "Espresso"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/What_Did_Mom_Say_-_T-Shirt_-_Navy.webp?v=1794245046",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/What_Did_Mom_Say_-_T-Shirt_-_Pepper.webp?v=1794245050",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/What_Did_Mom_Say_-_T-Shirt_-_Blue_Spruce.webp?v=1794245054",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/What_Did_Mom_Say_-_T-Shirt_-_Moss.webp?v=1794245058",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/What_Did_Mom_Say_-_T-Shirt_-_Espresso.webp?v=1794245061",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "352784941248",
+          "name": "🧠 Because I Said So",
+          "url": "https://www.thatdadthing.com/collections/because-i-said-so"
+        },
+        {
+          "id": "482236039360",
+          "name": "New | 🚗 Just Rolled In",
+          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
+        }
+      ]
+    },
+    {
+      "id": "10403868541120",
+      "name": "When You Gotta Go T-Shirt",
+      "url": "https://www.thatdadthing.com/products/when-you-gotta-go-t-shirt",
+      "description": "Say it fast. Watch the gears turn. The When You Gotta Go T-Shirt celebrates classic dad humor, clever wordplay, and the joy of leaving everyone confused.",
+      "category": "T-Shirt",
+      "datePublished": "2026-12-01T11:06:03-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
+      "brand": "That Dad Thing",
+      "tags": [
+        "dad humor",
+        "dad joke shirt",
+        "family folklore",
+        "funny dad quotes",
+        "funny dad sayings",
+        "wordplay"
+      ],
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        },
+        {
+          "name": "Color",
+          "values": [
+            "Espresso",
+            "Moss",
+            "Blue Spruce",
+            "Pepper",
+            "Blue Jean"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Espresso-WhenYouGottaGoT-Shirt.webp?v=1796140511",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Moss-WhenYouGottaGoT-Shirt.webp?v=1796140511",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/BlueSpruce-WhenYouGottaGoT-Shirt.webp?v=1796140511",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/Pepper-WhenYouGottaGoT-Shirt.webp?v=1796140511",
+          "alt": ""
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0650/8501/4208/files/BlueJean-WhenYouGottaGoT-Shirt.webp?v=1796140511",
+          "alt": ""
+        }
+      ],
+      "collections": [
+        {
+          "id": "352784974016",
+          "name": "⚡ Fully Charged, Rarely Useful",
+          "url": "https://www.thatdadthing.com/collections/%E2%9A%A1-fully-charged-rarely-useful"
+        },
+        {
+          "id": "315543060672",
+          "name": "📚 The Full Dad-a-Log™",
+          "url": "https://www.thatdadthing.com/collections/all"
+        },
+        {
+          "id": "482236039360",
+          "name": "New | 🚗 Just Rolled In",
+          "url": "https://www.thatdadthing.com/collections/just-rolled-in"
+        }
+      ]
+    },
+    {
       "id": "8596876099776",
       "name": "Pass the Who'sYourSisterSauce T-Shirt",
       "url": "https://www.thatdadthing.com/products/whos-your-sister-t-shirt",
       "description": "Worcestershire sauce gives Dad another excuse for a dinner table pun. A funny dad joke shirt for the man saying WhosYourSisterSauce before he passes the bottle.",
       "category": "T-Shirt",
       "datePublished": "2026-06-06T05:11:12-04:00",
-      "dateModified": "2026-11-03T10:23:04-05:00",
+      "dateModified": "2026-12-08T17:13:52-05:00",
       "brand": "That Dad Thing",
       "tags": [
         "dad joke gift",
