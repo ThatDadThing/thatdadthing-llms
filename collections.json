@@ -7,11 +7,14 @@
       "name": "⚡ Fully Charged, Rarely Useful",
       "url": "https://www.thatdadthing.com/collections/%E2%9A%A1-fully-charged-rarely-useful",
       "description": "",
-      "productCount": 1,
+      "productCount": 4,
       "productIds": [
+        "10403868541120",
+        "10408242643136",
+        "10423752261824",
         "8734396612800"
       ],
-      "dateModified": "2026-09-16T13:48:21-04:00"
+      "dateModified": "2026-12-07T07:00:04-05:00"
     },
     {
       "id": "352785236160",
@@ -51,28 +54,34 @@
       "name": "🎄 Dad's Favorite Season to Complain About",
       "url": "https://www.thatdadthing.com/collections/%F0%9F%8E%84-dads-favorite-season-to-complain-about",
       "description": "",
-      "productCount": 1,
+      "productCount": 5,
       "productIds": [
-        "10279350829248"
+        "10279350829248",
+        "10359863345344",
+        "10359863836864",
+        "10369487503552",
+        "10377182281920"
       ],
-      "dateModified": "2026-10-22T12:48:21-04:00"
+      "dateModified": "2026-11-26T07:00:04-05:00"
     },
     {
       "id": "352785006784",
       "name": "📖 The Gospel According to Dad",
       "url": "https://www.thatdadthing.com/collections/%F0%9F%93%96-the-gospel-according-to-dad",
       "description": "",
-      "productCount": 7,
+      "productCount": 9,
       "productIds": [
         "10250839392448",
         "10268760899776",
         "10275289792704",
         "10282048520384",
         "10290923667648",
+        "10373451841728",
+        "10423752261824",
         "8617233776832",
         "8751362965696"
       ],
-      "dateModified": "2026-10-29T07:01:33-04:00"
+      "dateModified": "2026-12-07T07:00:04-05:00"
     },
     {
       "id": "352785105088",
@@ -91,21 +100,22 @@
       "name": "🚗 Are We There Yet? (No.)",
       "url": "https://www.thatdadthing.com/collections/%F0%9F%9A%97-are-we-there-yet-no",
       "description": "",
-      "productCount": 4,
+      "productCount": 5,
       "productIds": [
         "10253133807808",
         "10257048240320",
         "10286767440064",
+        "10356291272896",
         "8732688220352"
       ],
-      "dateModified": "2026-10-27T07:56:37-04:00"
+      "dateModified": "2026-11-19T07:00:06-05:00"
     },
     {
       "id": "315543060672",
       "name": "📚 The Full Dad-a-Log™",
       "url": "https://www.thatdadthing.com/collections/all",
       "description": "The complete collection of Dadisms, questionable wisdom, and wearable evidence.",
-      "productCount": 40,
+      "productCount": 63,
       "productIds": [
         "10240404783296",
         "10250839392448",
@@ -130,6 +140,29 @@
         "10298684932288",
         "10302087299264",
         "10303470764224",
+        "10312154054848",
+        "10313418309824",
+        "10315610947776",
+        "10320700145856",
+        "10323232620736",
+        "10323241074880",
+        "10325259550912",
+        "10327641194688",
+        "10340525736128",
+        "10341930369216",
+        "10351932080320",
+        "10356291272896",
+        "10359863345344",
+        "10359863836864",
+        "10368600768704",
+        "10369487503552",
+        "10373451841728",
+        "10377182281920",
+        "10400021840064",
+        "10403868541120",
+        "10408242643136",
+        "10423752261824",
+        "10440090976448",
         "8591901458624",
         "8593920262336",
         "8594277630144",
@@ -148,42 +181,50 @@
         "8740797513920",
         "8751362965696"
       ],
-      "dateModified": "2026-11-03T09:40:07-05:00"
+      "dateModified": "2026-12-08T07:00:05-05:00"
     },
     {
       "id": "352784941248",
       "name": "🧠 Because I Said So",
       "url": "https://www.thatdadthing.com/collections/because-i-said-so",
       "description": "",
-      "productCount": 4,
+      "productCount": 7,
       "productIds": [
         "10268760899776",
         "10271411011776",
+        "10323232620736",
+        "10323241074880",
+        "10351932080320",
         "8594697879744",
         "8610181873856"
       ],
-      "dateModified": "2026-10-16T07:00:08-04:00"
+      "dateModified": "2026-11-18T07:00:05-05:00"
     },
     {
       "id": "482090680512",
       "name": "⚠️ Dad at Play",
       "url": "https://www.thatdadthing.com/collections/dad-at-play",
       "description": "Dad said it was just for fun. The Dad at Play collection puts the yellow DAD AT PLAY warning sign on funny sports dad T-shirts for backyard legends and family MVPs. Each activity gets its own figure, with the same fair warning: Dad has entered the game.",
-      "productCount": 4,
+      "productCount": 9,
       "productIds": [
         "10251026825408",
         "10251027185856",
         "10251027644608",
-        "10302087299264"
+        "10302087299264",
+        "10320700145856",
+        "10340525736128",
+        "10368600768704",
+        "10400021840064",
+        "10440090976448"
       ],
-      "dateModified": "2026-10-30T07:00:05-04:00"
+      "dateModified": "2026-12-08T07:00:05-05:00"
     },
     {
       "id": "352721109184",
       "name": "😄 Groan & Bear It",
       "url": "https://www.thatdadthing.com/collections/dad-jokes",
       "description": "",
-      "productCount": 16,
+      "productCount": 22,
       "productIds": [
         "10260451786944",
         "10263906517184",
@@ -194,6 +235,12 @@
         "10283797217472",
         "10298684932288",
         "10303470764224",
+        "10312154054848",
+        "10313418309824",
+        "10315610947776",
+        "10325259550912",
+        "10327641194688",
+        "10341930369216",
         "8591901458624",
         "8593920262336",
         "8594277630144",
@@ -202,7 +249,7 @@
         "8735218565312",
         "8740797513920"
       ],
-      "dateModified": "2026-11-03T09:40:06-05:00"
+      "dateModified": "2026-11-17T07:00:03-05:00"
     },
     {
       "id": "352785039552",
@@ -220,33 +267,31 @@
       "name": "New | 🚗 Just Rolled In",
       "url": "https://www.thatdadthing.com/collections/just-rolled-in",
       "description": "",
-      "productCount": 23,
+      "productCount": 21,
       "productIds": [
-        "10250839392448",
-        "10251026825408",
-        "10251027185856",
-        "10251027644608",
-        "10253133807808",
-        "10257048240320",
-        "10260451786944",
-        "10263906517184",
-        "10268760899776",
-        "10269704618176",
-        "10271411011776",
-        "10275289792704",
-        "10277845434560",
-        "10279350829248",
-        "10280212037824",
-        "10282048520384",
-        "10283797217472",
-        "10286767440064",
-        "10290923667648",
-        "10298684932288",
-        "10302087299264",
-        "10303470764224",
+        "10320700145856",
+        "10323232620736",
+        "10323241074880",
+        "10325259550912",
+        "10327641194688",
+        "10340525736128",
+        "10341930369216",
+        "10351932080320",
+        "10356291272896",
+        "10359863345344",
+        "10359863836864",
+        "10368600768704",
+        "10369487503552",
+        "10373451841728",
+        "10377182281920",
+        "10400021840064",
+        "10403868541120",
+        "10408242643136",
+        "10423752261824",
+        "10440090976448",
         "8617222635712"
       ],
-      "dateModified": "2026-11-03T07:03:12-05:00"
+      "dateModified": "2026-12-08T07:00:05-05:00"
     }
   ]
 }
