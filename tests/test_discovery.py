@@ -47,6 +47,44 @@ class Fixture:
         self.lineage[url] = hashlib.sha256(value.encode()).hexdigest()
         return value
 
+class GraceTests(unittest.TestCase):
+    def fixture(self, published):
+        f = Fixture()
+        key = d.SITE + "/products.json?limit=250&page=1"
+        rows = json.loads(f.values[key])["products"]
+        rows.append(dict(rows[0], id=2, handle="new", published_at=published, updated_at=ASOF))
+        f.values[key] = json.dumps({"products": rows})
+        f.values[d.SITE + "/products/new"] = document(d.SITE + "/products/new")
+        return f
+
+    def test_public_product_expires_from_publication_even_after_rebuild(self):
+        url = d.SITE + "/products/new"
+        f = self.fixture("2026-10-31T08:00:01-04:00")
+        for at in ("2026-10-31T12:00:01Z", ASOF):
+            bundle = d.build(f, at)
+            self.assertIn(url, [r["url"] for r in bundle["products.json"]["products"]])
+            usage = bundle["health.json"]["sitemapExceptions"]
+            self.assertEqual(usage["products"], [url])
+            self.assertEqual(usage["expiresAt"], "2026-11-01T12:00:01+00:00")
+        with self.assertRaises(d.Failure):
+            d.build(f, "2026-11-01T12:00:01Z")
+        key = d.SITE + "/sitemap.xml"
+        f.values[key] = f.values[key].replace("</urlset>", "<url><loc>" + url + "</loc></url></urlset>")
+        self.assertEqual(d.build(f, "2026-11-02T12:00:01Z")["health.json"]["sitemapExceptions"]["products"], [])
+
+    def test_bad_dates_and_old_edits_block(self):
+        for value in (None, "bad", "2026-11-01T11:00:00", "2026-11-01T12:00:01Z", "2026-10-30T12:00:00Z"):
+            with self.subTest(value=value), self.assertRaises(d.Failure):
+                d.build(self.fixture(value), ASOF)
+
+    def test_hidden_or_wrong_canonical_blocks(self):
+        for page in (document(P), document(d.SITE + "/products/new", '<meta name="ROBOTS" content="NOINDEX,follow">')):
+            f = self.fixture(ASOF)
+            f.values[d.SITE + "/products/new"] = page
+            with self.assertRaises(d.Failure):
+                d.build(f, ASOF)
+
+
 class Tests(unittest.TestCase):
     def test_public_coverage_and_determinism(self):
         first = d.build(Fixture(), ASOF)
