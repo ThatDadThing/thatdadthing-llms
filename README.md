@@ -24,7 +24,7 @@ An offline rebuild uses captured inputs; source capture times remain distinct fr
 
 ## Sources and outputs
 
-- Shopify product sitemap reconciled exactly with the paginated public product catalog.
+- Shopify product sitemap reconciled with the paginated public catalog. A catalog-only product may appear from its timezone-aware Shopify published_at until strictly before publication + 24 hours. Rebuilds and edits never reset this window. Canonical and indexing checks apply. A sitemap-only URL still blocks the build. Existing explicit approvals retain their identity and expiry checks. health.json lists affected URLs, productGraceUntil deadlines and the earliest active expiry in sitemapExceptions. The next build reassesses every omission. The 36-hour deployment freshness limit is separate.
 - Collection sitemap, canonical checks and paginated public product membership; empty/draft-only collections are held.
 - Article sitemap plus page Article/BlogPosting JSON-LD, canonical URLs and public descriptions.
 - Public FAQ details/summary blocks; public homepage brand description; FAQ tone answer.

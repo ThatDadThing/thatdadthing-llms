@@ -38,9 +38,14 @@ def require(ok, message):
     if not ok:
         raise Failure(message)
 
+def blocks_indexing(value):
+    return bool(re.search(r"\b(noindex|none)\b", value, re.I))
+
+
 class Document(HTMLParser):
     def __init__(self, text):
         super().__init__(convert_charrefs=True)
+        self.noindex = False
         self.canonical = None
         self.description = ""
         self.scripts = []
@@ -61,6 +66,8 @@ class Document(HTMLParser):
         a = dict(attrs)
         if tag == "link" and "canonical" in a.get("rel", "").split():
             self.canonical = a.get("href")
+        if tag == "meta" and (a.get("name") or "").lower() in ("robots", "googlebot"):
+            self.noindex |= blocks_indexing(a.get("content") or "")
         if tag == "meta" and a.get("name") == "description":
             self.description = a.get("content", "")
         if tag == "script" and a.get("type") == "application/ld+json":
@@ -193,7 +200,7 @@ class Source:
                         env = dict(os.environ, TDT_SOURCE_URL=request_url, TDT_SOURCE_UA=UA)
                         command = ("$ErrorActionPreference='Stop'; "
                             "$r=Invoke-WebRequest -Uri $env:TDT_SOURCE_URL -UserAgent $env:TDT_SOURCE_UA -Headers @{'Cache-Control'='no-cache'} -TimeoutSec 30 -SkipHttpErrorCheck; "
-                            "@{url=$r.BaseResponse.RequestMessage.RequestUri.AbsoluteUri;status=[int]$r.StatusCode;retryAfter=($r.Headers['Retry-After'] -join '');content=$r.Content}|ConvertTo-Json -Compress")
+                            "@{url=$r.BaseResponse.RequestMessage.RequestUri.AbsoluteUri;status=[int]$r.StatusCode;retryAfter=($r.Headers['Retry-After'] -join '');robots=($r.Headers['X-Robots-Tag'] -join ',');content=$r.Content}|ConvertTo-Json -Compress")
                         proc = subprocess.run(["pwsh", "-NoProfile", "-NonInteractive", "-Command", command],
                             env=env, capture_output=True, text=True, encoding="utf-8", timeout=45, check=True)
                         result = json.loads(proc.stdout)
@@ -201,12 +208,16 @@ class Source:
                             raise HTTPError(url, result["status"], "Public source request failed",
                                             {"Retry-After": result.get("retryAfter", "")}, None)
                         require(urlsplit(result["url"]).hostname == p.hostname, "Cross-host redirect")
+                        robots = result.get("robots", "")
                         text = result["content"]
                     else:
                         with urlopen(Request(request_url, headers={"User-Agent": UA, "Cache-Control": "no-cache"}), timeout=30) as r:
                             require(r.status == 200, "Source did not return 200: " + url)
                             require(urlsplit(r.url).hostname == p.hostname, "Cross-host redirect")
+                            robots = ",".join(r.headers.get_all("X-Robots-Tag", []))
                             text = r.read().decode("utf-8")
+                    if p.path.startswith("/products/"):
+                        require(not blocks_indexing(robots), "Product forbids indexing: " + url)
                     break
                 except HTTPError as exc:
                     if attempt == 2 or exc.code not in (429, 500, 502, 503, 504):
@@ -266,6 +277,20 @@ def require_active_exception(page, now):
             "Sitemap exception expired or not yet approved: " + page["url"])
 
 
+def grace_deadline(product, now, url):
+    raw = product.get("published_at")
+    try:
+        published = dt.datetime.fromisoformat(raw.replace("Z", "+00:00"))
+    except (AttributeError, TypeError, ValueError) as exc:
+        raise Failure("Invalid product publication: " + url) from exc
+    require(published.tzinfo is not None, "Missing publication timezone: " + url)
+    published = published.astimezone(dt.timezone.utc)
+    deadline = published + dt.timedelta(hours=24)
+    require(now is not None and published <= now < deadline,
+            "Product sitemap/catalog mismatch outside 24-hour grace: " + url)
+    return deadline.isoformat()
+
+
 def public_products(source, sitemap, exceptions=None, now=None):
     records = {}
     for page in range(1, 101):
@@ -285,7 +310,10 @@ def public_products(source, sitemap, exceptions=None, now=None):
     require(expected <= set(records), "Product sitemap/catalog mismatch; refuse partial or unlisted export")
     for url in set(records) - expected:
         approval = exceptions.get(url)
-        require(approval is not None and approval["type"] == "product", "Product sitemap/catalog mismatch; refuse partial or unlisted export")
+        if approval is None:
+            grace_deadline(records[url], now, url)
+            continue
+        require(approval["type"] == "product", "Invalid product approval: " + url)
         require_active_exception(approval, now)
         require(str(records[url]["id"]) == approval["id"] and
                 timestamp(records[url]["published_at"]) == timestamp(approval["publishedAt"]),
@@ -396,6 +424,8 @@ def build(source, as_of, editorial=None, sitemap_exceptions=None):
     sitemap_exceptions = sitemap_exceptions or {}
     product_data = public_products(source, sitemap, sitemap_exceptions, now)
     used_products = sorted(set(product_data) - set(sitemap))
+    grace = {u: grace_deadline(product_data[u], now, u)
+             for u in used_products if u not in sitemap_exceptions}
     used_articles = []
     for url, approval in sitemap_exceptions.items():
         if approval["type"] == "article" and url not in sitemap:
@@ -412,6 +442,12 @@ def build(source, as_of, editorial=None, sitemap_exceptions=None):
         return url, d
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         docs = dict(pool.map(fetch_page, page_urls))
+    for url in grace:
+        require(not docs[url].noindex, "Unlisted product during sitemap grace: " + url)
+    deadlines = dict(grace)
+    for url in used_products + used_articles:
+        if url not in grace:
+            deadlines[url] = sitemap_exceptions[url]["expiresAt"]
     products = []
     for url, p in sorted(product_data.items()):
         require(timestamp(p.get("published_at")) <= now, "Future product: " + url)
@@ -488,9 +524,9 @@ def build(source, as_of, editorial=None, sitemap_exceptions=None):
     bundle["health.json"] = {"schemaVersion": 1, "generatedAt": as_of, "sourceFingerprint": source_digest,
         "sourceSnapshotStartedAt": min(getattr(source, "captured", {}).values(), default=as_of),
         "sourceSnapshotFinishedAt": max(getattr(source, "captured", {}).values(), default=as_of),
-        "counts": counts, "coverage": "Sitemap reconciliation with explicitly approved expiring exceptions; collections require verified public product membership",
+        "counts": counts, "coverage": "Sitemap reconciliation with 24-hour new product grace and approved expiring exceptions; collections require verified public product membership",
         "sitemapExceptions": {"products": used_products, "articles": sorted(used_articles),
-            "expiresAt": max((sitemap_exceptions[u]["expiresAt"] for u in used_products + used_articles), default=None)},
+            "expiresAt": min(deadlines.values(), key=timestamp, default=None), "productGraceUntil": grace},
         "productEditorial": {"approvedMatched": enriched_count},
         "collectionEligibility": {"examined": len(collection_urls), "included": len(collections), "excludedEmpty": excluded_empty},
         "sourceURLs": dict(sorted(source.lineage.items()))}
